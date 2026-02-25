@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Задание 2 — Размер экрана</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background: #f0f2f5;
+      font-family: sans-serif;
+    }
+
+    button {
+      padding: 12px 28px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      background: #3a86ff;
+      color: #fff;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    button:hover {
+      background: #2563eb;
+    }
+  </style>
+</head>
+<body>
+
+<button id="screenBtn">Размер экрана</button>
+
+<script>
+  document.getElementById('screenBtn').addEventListener('click', () => {
+    const screenW = window.screen.width;
+    const screenH = window.screen.height;
+    const windowW = window.innerWidth;
+    const windowH = window.innerHeight;
+
+    alert(
+      `Разрешение экрана: ${screenW} × ${screenH} px\n` +
+      `Размер окна браузера: ${windowW} × ${windowH} px`
+    );
+  });
+</script>
+
+</body>
+</html>
